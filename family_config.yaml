@@ -1,0 +1,38 @@
+settings:
+  cooldown_seconds: 300
+  camera_index: 0
+  frame_resize_factor: 0.25
+  motion_threshold: 5000
+  face_tolerance: 0.5
+  tts_rate: 160
+  tts_volume: 0.9
+
+family:
+  kevin:
+    display_name: "Kevin"
+    weather_location: "37.77,-122.42"  # lat,lon — Google "my city coordinates"
+    calendar_url: ""
+
+  sarah:
+    display_name: "Sarah"
+    weather_location: "37.77,-122.42"
+    calendar_url: ""
+
+  mom:
+    display_name: "Mom"
+    weather_location: "37.77,-122.42"
+    calendar_url: ""
+
+  dad:
+    display_name: "Dad"
+    weather_location: "37.77,-122.42"
+    calendar_url: ""
+
+  emma:
+    display_name: "Emma"
+    weather_location: "37.77,-122.42"
+    calendar_url: ""
+
+unknown:
+  greeting: "Hello! Welcome."
+  speak: true

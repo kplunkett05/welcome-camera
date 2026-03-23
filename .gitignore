@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pkl
+data/faces/*/
+data/models/
+venv/
+*.pdf
+*.tar.gz
+/tmp/
+.DS_Store
